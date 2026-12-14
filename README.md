@@ -4,7 +4,7 @@ I'm a Clinical Research Sciences undergraduate at North Carolina Central Univers
 
 My main project is [briteAi](https://github.com/JeremeNode/briteAi-showcase), a workspace for investigating AI-assisted clinical trial screening. It connects synthetic evaluation results to the underlying cases and calculations. A developing literature tool also retrieves scientific passages for inspection.
 
-[![briteAi research workspace](assets/briteai-workspace.png)](https://github.com/JeremeNode/briteAi-showcase)
+[![briteAi landing page](https://raw.githubusercontent.com/JeremeNode/briteAi-showcase/main/docs/screenshots/landing-desktop.png)](https://github.com/JeremeNode/briteAi-showcase)
 
 An early briteAi validator accepted explanations that contradicted the recorded decisions. Finding that failure led to stronger regression checks. More recently, a local model's citation checker accepted an incorrect attribution. That experiment reinforced the need to test the verifier as carefully as the model.
 
