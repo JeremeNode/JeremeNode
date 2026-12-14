@@ -1,48 +1,15 @@
-<p align="center">
-  <img src="assets/profile-banner.svg" alt="Jereme Throckmorton — Clinical Research Sciences and AI assurance" width="100%" />
-</p>
+# Jereme Throckmorton
 
-<p align="center"><strong>Clinical Research Sciences · AI Assurance · Responsible AI</strong><br />North Carolina Central University</p>
+I'm a Clinical Research Sciences undergraduate at North Carolina Central University. I build research tools to examine where AI systems fail and whether their conclusions can be traced to evidence.
 
-## About me
+My main project is [briteAi](https://github.com/JeremeNode/briteAi-showcase), a workspace for investigating AI-assisted clinical trial screening. It connects synthetic evaluation results to the underlying cases and calculations. A developing literature tool also retrieves scientific passages for inspection.
 
-I am a Clinical Research Sciences undergraduate exploring the intersection of scientific methodology, artificial intelligence and responsible technology. I am particularly interested in how we can evaluate AI systems, investigate their failures and make their conclusions traceable to evidence.
+[![briteAi research workspace](assets/briteai-workspace.png)](https://github.com/JeremeNode/briteAi-showcase)
 
-My work focuses on building practical, evidence-centered AI systems through AI-assisted development, reproducible testing and scientific evaluation.
+An early briteAi validator accepted explanations that contradicted the recorded decisions. Finding that failure led to stronger regression checks. More recently, a local model's citation checker accepted an incorrect attribution. That experiment reinforced the need to test the verifier as carefully as the model.
 
-## Flagship project — briteAi
+I use AI-assisted development and work with Python, JavaScript, retrieval experiments and reproducible tests. The project currently uses synthetic evaluations and public literature. Independent clinical review is still pending.
 
-**Intelligence, held accountable.**
+I'm interested in AI engineering and research opportunities involving model evaluation, retrieval systems and scientific computing.
 
-briteAi is an independent research prototype I am developing to investigate AI reliability. It combines model-assisted reasoning with deterministic scientific computing and evidence verification, rather than relying on a language model to establish its own correctness.
-
-| Capability | What it does |
-| :--- | :--- |
-| AI investigations | Uses model-assisted reasoning to select authorized analysis tools. |
-| Scientific evaluation | Compares recorded model behavior against defined reference evidence. |
-| Trust Kernel | Checks specified evidence and policy conditions; withholds unsupported outputs. |
-| Evidence intelligence | Connects results to versioned records, calculations and interactive visualizations. |
-
-**Development status:** Local prototype with tested live model integration and synthetic-data engineering demonstrations. Independent scientific review is pending. Not clinically validated or intended for clinical use.
-
-[**Explore the briteAi project →**](https://github.com/JeremeNode/briteAi-showcase)
-
-## Focus areas
-
-| AI assurance | Clinical research | Technical projects |
-| :--- | :--- | :--- |
-| Model evaluation | Research methodology | AI-assisted development |
-| Responsible AI | Reproducibility | Python and JavaScript tooling |
-| AI governance | Evidence integrity | API integration and testing |
-| Model risk | Statistical interpretation | Interactive data visualization |
-
-## Currently exploring
-
-- Evaluation methods for clinical AI and language models.
-- Evidence-grounded reasoning and trustworthy AI workflows.
-- Reproducible experiments, uncertainty reporting and independent verification.
-- Opportunities to contribute to responsible AI and clinical AI research.
-
----
-
-<p align="center"><sub>Build thoughtfully. Evaluate rigorously. Let the evidence speak.</sub></p>
+[Explore the application and engineering results](https://github.com/JeremeNode/briteAi-showcase)
